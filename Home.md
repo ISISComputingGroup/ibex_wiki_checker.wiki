@@ -9,7 +9,7 @@ Some URL parameters are being incorrectly flagged: [E3613A power supply](http://
 
 [This is a page on this wiki](Another-Page)
 
-[This is a page in a folder on this wiki](test-folder/Page-in-folder)
+[This is a page in a folder on this wiki](test-folder\Page-in-folder)
 
 `basgeawgreaharh`
 
