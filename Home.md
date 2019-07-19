@@ -9,6 +9,8 @@ Some URL parameters are being incorrectly flagged: [E3613A power supply](http://
 
 [This is a page on this wiki](Another-Page)
 
+[This is a picture on this wiki](test-folder/Capture.png)
+
 `basgeawgreaharh`
 
 Jülich
