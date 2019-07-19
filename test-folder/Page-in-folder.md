@@ -1,1 +1,0 @@
-This page is in a folder in the wiki, and linked to from the main page.
