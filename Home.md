@@ -19,6 +19,6 @@ Tripple qote coad bloc wit spelllin mistaks
 
 [This is a page on this wiki](Another-Page)
 
-This is a non-recursive screenshot of this wiki page:
+This is a screenshot of an older version of this wiki page:
 
-![This is a picture on this wiki](images/Capture.PNG
+![This is a picture on this wiki](images/Capture.PNG)
