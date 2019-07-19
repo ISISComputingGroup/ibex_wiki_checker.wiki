@@ -7,11 +7,7 @@ zenity should not be an allowed word.
 
 Some URL parameters are being incorrectly flagged: [E3613A power supply](http://www.keysight.com/en/pd-838240-pn-E3610A/30w-power-supply-8v-3a-or-15v-2a?cc=GB&lc=eng&lsrch=true&searchT=E3613A) is now discontinued.
 
-[This is a page on this wiki](Another-Page)
 
-This is a screenshot of this wiki page:
-
-![This is a picture on this wiki](images/Capture.PNG)
 
 `basgeawgreaharh`
 
@@ -20,3 +16,9 @@ Jülich
 ```
 Tripple qote coad bloc wit spelllin mistaks
 ```
+
+[This is a page on this wiki](Another-Page)
+
+This is a non-recursive screenshot of this wiki page:
+
+![This is a picture on this wiki](images/Capture.PNG
