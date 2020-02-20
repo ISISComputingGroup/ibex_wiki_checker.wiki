@@ -7,6 +7,7 @@ zenity should not be an allowed word.
 
 Some URL parameters are being incorrectly flagged: [E3613A power supply](http://www.keysight.com/en/pd-838240-pn-E3610A/30w-power-supply-8v-3a-or-15v-2a?cc=GB&lc=eng&lsrch=true&searchT=E3613A) is now discontinued.
 
+[link without https](www.vogella.com/tutorials/EclipseJobs/article.html)
 
 
 `basgeawgreaharh`
