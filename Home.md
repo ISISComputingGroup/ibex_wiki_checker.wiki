@@ -9,6 +9,8 @@ Some URL parameters are being incorrectly flagged: [E3613A power supply](http://
 
 [link without https](www.vogella.com/tutorials/EclipseJobs/article.html)
 
+[link with http](www.vogella.com/tutorials/EclipseJobs/article.html)
+
 
 `basgeawgreaharh`
 
